@@ -1,0 +1,20 @@
+1
+00:00:01,000 --> 00:00:03,500
+Hey, are you coming to the meeting?
+
+2
+00:00:04,000 --> 00:00:06,000
+Yeah, just give me a minute.
+
+3
+00:00:07,500 --> 00:00:10,000
+The client wants a full report by Friday.
+
+4
+00:00:11,000 --> 00:00:13,500
+That's tight. Can we push it to Monday?
+
+5
+00:00:14,000 --> 00:00:16,000
+I'll check with the boss.
+

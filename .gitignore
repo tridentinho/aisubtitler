@@ -1,0 +1,5 @@
+.env
+*.srt
+!test_sample.srt
+__pycache__/
+*.pyc
